@@ -25,3 +25,15 @@ https://yassinkhalifa08.github.io/YSK/
 - JavaScript
 
 ## 📂 Project Structure
+
+```text
+YSK/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── LICENSE
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+└── assets/
