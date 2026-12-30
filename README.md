@@ -23,3 +23,6 @@ A modern responsive portfolio website created to showcase web design and develop
 
 ## Author
 Yassin Khalifa
+Improve README documentation
+CODE_OF_CONDUCT.md
+
