@@ -2,24 +2,26 @@
 
 A modern responsive portfolio website created to showcase web design and development skills.
 
-## Features
-- Responsive design
+## 🌐 Live Demo
+
+Visit the website:
+
+https://yassinkhalifa08.github.io/YSK/
+
+## ✨ Features
+
+- Responsive design for desktop and mobile
 - Modern landing page
 - Portfolio showcase
 - Services section
 - Contact section
+- Smooth animations
 - Clean HTML, CSS and JavaScript structure
 
-## Technologies
+## 🛠 Technologies
+
 - HTML5
 - CSS3
 - JavaScript
 
-## Roadmap
-- Add animations
-- Add real project screenshots
-- Improve accessibility
-- Deploy with GitHub Pages
-
-## Author
-Yassin Khalifa
+## 📂 Project Structure
