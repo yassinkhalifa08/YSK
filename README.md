@@ -1,11 +1,25 @@
 # YSK Web Designer Portfolio
 
-A modern web designer portfolio website.
+A modern responsive portfolio website created to showcase web design and development skills.
 
 ## Features
 - Responsive design
 - Modern landing page
-- Portfolio section
+- Portfolio showcase
+- Services section
 - Contact section
+- Clean HTML, CSS and JavaScript structure
 
-Built with HTML and CSS.
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+
+## Roadmap
+- Add animations
+- Add real project screenshots
+- Improve accessibility
+- Deploy with GitHub Pages
+
+## Author
+Yassin Khalifa
