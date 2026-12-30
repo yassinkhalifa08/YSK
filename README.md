@@ -52,3 +52,4 @@ The following is not allowed:
 If you notice a problem, please create an issue or contact the project maintainer.
 
 Thank you for helping make YSK better.
+Add code of conduct
